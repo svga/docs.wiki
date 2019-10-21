@@ -1,0 +1,1 @@
+[SVGA 特性支持表 20191021](https://docs.qq.com/sheet/DT3Z2ektWRnZPaFJM?tab=nrwudd&c=A1A0A0)
